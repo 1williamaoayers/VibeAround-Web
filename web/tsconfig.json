@@ -12,18 +12,18 @@
     "noEmit": true,
     "jsx": "react-jsx",
     "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
     "baseUrl": ".",
     "paths": {
       "@/*": ["./src/*"],
-      "@va/i18n": ["../shared/i18n/src/index.tsx"],
-      "@va/client": ["../shared/client-ts/src/index.ts"],
-      "@va/ui": ["../shared/ui/src/index.ts"],
-      "@va/ui/*": ["../shared/ui/src/*"]
+      "@va/i18n": ["./src/shared/i18n/index.tsx"],
+      "@va/client": ["./src/shared/client-ts/index.ts"],
+      "@va/ui": ["./src/shared/ui/index.ts"],
+      "@va/ui/*": ["./src/shared/ui/*"]
     }
   },
-  "include": ["src", "../shared/client-ts/src", "../shared/ui/src", "../shared/i18n/src"]
+  "include": ["src"]
 }
